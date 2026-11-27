@@ -1,0 +1,3 @@
+use electro as E
+use logic as
+method stay(a: Signal, b: Signal) = a E::|| b

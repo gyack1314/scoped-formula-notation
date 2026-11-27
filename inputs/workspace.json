@@ -1,0 +1,41 @@
+{
+  "editions": [
+    {
+      "id": "initial",
+      "electro": "electro@1",
+      "logic": "logic@1"
+    },
+    {
+      "id": "impl",
+      "electro": "electro@1p",
+      "logic": "logic@1"
+    },
+    {
+      "id": "group",
+      "electro": "electro@2",
+      "logic": "logic@1"
+    }
+  ],
+  "inputs": {
+    "a": 2,
+    "b": 3,
+    "c": 9,
+    "x": true,
+    "y": false
+  },
+  "functions": {
+    "explode": "error on call",
+    "electro@1/parallel": "(l*r)/(l+r)",
+    "electro@1p/parallel": "(l*r)/(l+r)+1",
+    "electro@2/parallel": "(l*r)/(l+r)",
+    "electro@1/magnitude": "abs(v)",
+    "electro@1p/magnitude": "abs(v)",
+    "electro@2/magnitude": "abs(v)",
+    "electro@1/both": "l and r",
+    "electro@1p/both": "l and r",
+    "electro@2/both": "l and r",
+    "logic@1/xor": "l != r",
+    "logic@1/plus": "l+r",
+    "logic@1/fallback": "max(l,r)"
+  }
+}

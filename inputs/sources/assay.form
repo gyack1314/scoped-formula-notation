@@ -1,0 +1,10 @@
+use electro as E
+use logic as L
+method osc(a: Signal, b: Signal, c: Signal) = a E::|| b L::+ c
+scope E {
+    method protected_flag(x: Bool) = x && explode()
+}
+scope E, L {
+    method unresolved(x: Signal, y: Signal) = x || y
+    method chosen(a: Signal, b: Signal, c: Signal) = (a E::|| b) L::+ c
+}

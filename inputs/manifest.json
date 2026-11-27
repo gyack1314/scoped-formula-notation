@@ -1,0 +1,11 @@
+{
+  "files": {
+    "notices/electro-1.ops": "3aef1c3d9d201a28154e7665cc55d661deee7412ece9b8160ce6cf607b02bb36",
+    "notices/electro-1p.ops": "8f395b923c8a990ab4f037eb295e54d03bbe27deb4c5055b5e6615e6e3f1ee84",
+    "notices/electro-2.ops": "c4ab8a4faa45b3ef348a371c67a7877d6d35f5c309f47704b781de2e26d07fbb",
+    "notices/logic-1.ops": "935deb69902fc3804ed2688a7c33d1ce79789ec473a2f477b49974f524f1119c",
+    "sources/assay.form": "590cd8e9f7cd622201d640863290a9b61e2697f6b45584ce8b208582807d7d45",
+    "sources/draft.form": "ba4e3fcf9830f84e630b402d7bd27a4aa0de63e40d4c5d113b75209e163f6383",
+    "workspace.json": "a7716f042da7cf0602d55d5a9ea25edde75ad972687640540b27cbc24db0b3a5"
+  }
+}

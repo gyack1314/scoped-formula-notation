@@ -1,0 +1,4 @@
+module logic@1
+infix "||" right priority 48 export xor : Bool, Bool -> Bool eager
+infix "+" left priority 45 export plus : Signal, Signal -> Signal eager
+infix "||" left priority 30 export fallback : Signal, Signal -> Signal eager

@@ -1,0 +1,4 @@
+module electro@2
+infix "||" left priority 50 export parallel : Signal, Signal -> Signal eager
+prefix "||" priority 70 export magnitude : Signal -> Signal eager
+infix "&&" left priority 40 export both : Bool, Bool -> Bool short_circuit_false
