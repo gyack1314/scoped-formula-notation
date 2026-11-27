@@ -37,5 +37,11 @@
     "logic@1/xor": "l != r",
     "logic@1/plus": "l+r",
     "logic@1/fallback": "max(l,r)"
+  },
+  "signatures": {
+    "explode": {
+      "parameters": [],
+      "result": "Bool"
+    }
   }
 }
